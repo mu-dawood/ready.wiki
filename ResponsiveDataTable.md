@@ -164,3 +164,67 @@ IconAction.toggle(
   },
 ),
 ```
+
+
+
+# Filters
+
+Filters is list of widgets so it can be any thing but we already had some widgets that may be used as filters
+
+### Search filter
+
+```dart
+SearchFilter(
+  onChange: (String? value) {
+    /// 
+  },
+),
+```
+
+### Toggle filter
+
+```dart
+ToggleFilter(
+  onChange: (bool? value) {
+    /// 
+  },
+),
+```
+
+### Time filter
+
+```dart
+TimeFilter(
+  onChange: (TimeOfDay? value) {
+    /// 
+  },
+),
+```
+
+
+### Date filter
+
+```dart
+DateFilter(
+  onChange: (DateTime? value) {
+    /// 
+  },
+),
+```
+
+### Options filter
+```dart
+SingleOptionFilter(
+  onChange: (int? value) {
+    ///
+  },
+  display: 'My option',
+  items: [
+    OptionFilterItem(display: 'Item 1',value: 1),
+    OptionFilterItem(display: 'Item 2',value: 2),
+    OptionFilterItem(display: 'Item 3',value: 3),
+  ],
+),
+```
+
+It can be of any type not just `int`
