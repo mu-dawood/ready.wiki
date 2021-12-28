@@ -34,7 +34,7 @@ controller |  The list state controller |
 keepAlive |  Whether to keep a live or not | 
 type |  whether to show list or datatable , leave empty for automatic | ✓
 actions |  actions to display at the top of datatable or list | 
-rowActions |  list of [`Action`](#Row Actions) to display in each row | 
+rowActions |  list of [`Action`](#row-actions) to display in each row | 
 filters |  List of widgets to display in [filters](#Filters) sheet like search or date | 
 selectionButton | Widget builder for the button to be visible when there is selection, leave empty to disable selections | ✓
 
