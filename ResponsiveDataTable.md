@@ -53,6 +53,21 @@ initialRowsPerPage |  the initial rows per page , its must be one of  `available
 
 # ListOptions
 
+My be simple like that 
+```dart
+ListOptions(
+   title: (FakeItem item) => Text(item.name),
+)
+```
+
+Or you can build your own 
+```dart
+ListOptions.builder(
+  builder: (item, int index, LayoutType layout, List<Widget> actions) {
+    // Your own widget
+  },
+)
+```
 
 Property | Description  | Nullable
 -- | ------ | -
