@@ -49,3 +49,30 @@ padding |  Padding to applied for datatable |
 refreshButton |  Custom refresh button to be displayed at the top of datatable ,leave empty for default | 
 availableRowsCount |  list of `int` that will be displayed to user to choose one of them, must contain `initialRowsPerPage` | 
 initialRowsPerPage |  the initial rows per page , its must be one of  `availableRowsCount` | 
+
+
+# ListOptions
+
+
+Property | Description  | Nullable
+-- | ------ | -
+scrollController |  List scroll controller | ✓
+headerSlivers |  Slivers at the top of the list or grid | ✓
+footerSlivers |  Slivers at the end | ✓
+innerFooterSlivers |  Sliver at the end but before the infinite loading| ✓
+placeholdersConfig | Config for placeholders when list is empty or has error | ✓
+allowRefresh | whether to allow pull to refresh or not | ✓
+allowLoadNext |  whether to allow infinite scroll or not | ✓
+noMoreText | The text to displayed when no more items | ✓
+loadMoreText | The text to display when  items loaded but not fill the screen | ✓
+padding | padding of the list | ✓
+reverse | whether to reverse the list or not | ✓
+showNoMoreText | if false we will not show 'No more text' at the end of the list | ✓
+shimmerScopeGradient | gradient of shimmer scope | ✓
+allowFakeItems | if this is true the the item that passed to builder item may be null, useful to display shimmer | ✓
+shrinkWrap | whether to shrink-wrap or not | ✓
+axis | axis of the list | ✓
+physics | physics of the list | ✓
+topLevelFooterSlivers | The first items in the list | ✓
+topLevelHeaderSlivers | The last items in the list | ✓
+pageSize |  page size to be passed to controller loadData| ✓
