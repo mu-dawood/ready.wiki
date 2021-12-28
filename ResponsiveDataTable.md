@@ -34,7 +34,7 @@ controller |  The list state controller |
 keepAlive |  Whether to keep a live or not | 
 type |  whether to show list or datatable , leave empty for automatic | ✓
 actions |  actions to display at the top of datatable or list | 
-rowActions |  list of [`Action`](#Action) to display in each row | 
+rowActions |  list of [`Action`](#Row Actions) to display in each row | 
 filters |  List of widgets to display in [filters](#Filters) sheet like search or date | 
 selectionButton | Widget builder for the button to be visible when there is selection, leave empty to disable selections | ✓
 
@@ -91,3 +91,76 @@ physics | physics of the list | ✓
 topLevelFooterSlivers | The first items in the list | ✓
 topLevelHeaderSlivers | The last items in the list | ✓
 pageSize |  page size to be passed to controller loadData| ✓
+
+
+# Row Actions
+
+These actions will be displayed at the end of each row or list item
+
+currently there is `IconAction` that you can make your own actions by extending `Action`
+
+```dart
+  IconAction({
+    required this.action,
+    required this.icon,
+    required this.color,
+    required this.toolTip,
+    this.enabled = _defEnabled,
+  });
+```
+
+### View action
+```dart
+IconAction.view(
+  action: (BuildContext context, ReadyListCubit controller, FakeItem item) {
+   
+  },
+),
+```
+
+
+### Delete action
+```dart
+IconAction.delete(
+  action: (BuildContext context, ReadyListCubit controller, FakeItem item) {
+   
+  },
+),
+```
+
+### Edit action
+```dart
+IconAction.edit(
+  action: (BuildContext context, ReadyListCubit controller, FakeItem item) {
+   
+  },
+),
+```
+
+### Deactivate action
+```dart
+IconAction.deactivate(
+  action: (BuildContext context, ReadyListCubit controller, FakeItem item) {
+   
+  },
+),
+```
+
+### Activate action
+```dart
+IconAction.activate(
+  action: (BuildContext context, ReadyListCubit controller, FakeItem item) {
+   
+  },
+),
+```
+
+### Toggle action
+```dart
+IconAction.toggle(
+  isActive: true | false,
+  action: (BuildContext context, ReadyListCubit controller, FakeItem item) {
+   
+  },
+),
+```
