@@ -11,17 +11,18 @@
 
 ```dart
 
-class ReadyListCubit extends Cubit<ReadyListState<FakeItem>> implements RemoteReadyListController<FakeItem> {
+class ReadyListCubit extends Cubit<ReadyListState<FakeItem>> implements ReadyListController<FakeItem> {
   ReadyListCubit() : super(ReadyListState<FakeItem>());
-
+  /// if you don't need to use loading features you can return null
+  /// ListLoadingHandler<FakeItem>? get handler =>null
   @override
-  Future<ReadylistResponse<FakeItem>> loadData({
-    ICancelToken? cancelToken,
-    required int skip,
-    required int pageSize,
-  }) async {
-    /// Fetch your data
-  }
+  ListLoadingHandler<FakeItem>? get handler => DefaultListLoadingHandler(
+        loadData: (skip, pageSize, cancelToken) async {
+           /// Fetch your data
+        },
+        controller: this,
+      );
+  
 }
 
 
