@@ -12,7 +12,7 @@
 ```dart
 
 class ReadyListCubit extends Cubit<ReadyListState<FakeItem>> implements ReadyListController<FakeItem> {
-  ReadyListCubit() : super(ReadyListState<FakeItem>());
+  ReadyListCubit() : super(const ReadyListState.firstState());
   /// if you don't need to use loading features you can return null
   /// ListLoadingHandler<FakeItem>? get handler =>null
   @override
