@@ -46,7 +46,7 @@ class ReadyListCubit extends ChangeNotifier implements ReadyRemoteController<Fak
   }
 
   @override
-  Future<ReadylistResponse<FakeItem>> loadData({
+  Future<ReadyListState<FakeItem>> loadData({
     ICancelToken? cancelToken,
     required int skip,
     required int pageSize,
