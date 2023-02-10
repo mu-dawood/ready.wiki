@@ -30,7 +30,7 @@ class ReadyListCubit extends Cubit<ReadyListState<FakeItem>> implements ReadyLis
 
 # if you want to use your own class or change notifier
 ```dart
-class ReadyListCubit extends ChangeNotifier implements RemoteReadyListController<FakeItem> {
+class ReadyListCubit extends ChangeNotifier implements ReadyRemoteController<FakeItem> {
   ReadyListState<FakeItem> _state = ReadyListState<FakeItem>();
   @override
   ReadyListState<FakeItem> get state => _state;
